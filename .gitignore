@@ -25,6 +25,8 @@ data/
 archive/
 main_archive/
 *.pdf
+notes/
+notebook/
 
 # Secrets & configs
 .env
@@ -38,3 +40,5 @@ logs/
 dist/
 build/
 document_portal.egg-info/
+
+
